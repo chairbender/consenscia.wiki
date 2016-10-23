@@ -1,1 +1,1 @@
-[[Plan|Plan]]
+See sidebar for navigation.
